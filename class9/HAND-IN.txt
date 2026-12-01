@@ -1,0 +1,12 @@
+Class 9 Injection hand-in
+
+Fix
+The login lookup binds the username as a SQL parameter. The administrator's
+Ping form calls ping with an argument list and does not invoke a shell.
+Both fixes are in web/app.py.
+
+Verification
+The original Class 9 submission recorded that the injection attempts were
+blocked after the fix and that ordinary login and Ping still worked.
+The integration checks use a test database and a mocked Ping process to
+verify the SQL parameters and process arguments.

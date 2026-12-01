@@ -1,0 +1,11 @@
+Class 10 Stored XSS hand-in
+
+Fix
+The student dashboard and teacher grade table render stored grade comments
+with Jinja's default HTML escaping. The changes are in
+web/templates/dashboard.html and web/templates/teacher.html.
+
+Verification
+The original Class 10 submission recorded that the saved comment displayed
+as text on both pages after the fix. Integration checks confirm that both
+templates escape HTML characters and still render a plain-text comment.

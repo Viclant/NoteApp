@@ -424,7 +424,6 @@ def admin():
 @app.route("/admin/ping", methods=["POST"])
 def admin_ping():
     # Flaw #11 fixed: the global before_request hook checks this POST.
-    # Flaw #9: command injection via os/system shell.
     if not login_required("admin"):
         return redirect(url_for("login"))
     host = request.form.get("host", "")
